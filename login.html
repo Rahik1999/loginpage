@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="mybody" onload="changebg()">
+    <form id="form" action="action.php" onmouseenter="hello()" onmouseleave="leave()" >
+        <div class="header">
+             <img src="icon.jpg" alt="#">
+             <h2 id="text1">Login Forms</h2>
+
+        </div>
+        <label  id="txt1" for="username"  class="txt">username</label><br>
+        <input  type="text" id="user" class="input" placeholder="give your username"><br><br>
+        <label  id="txt2" for="pass" class="txt">password</label><br>
+        <input type="password" id="pass" class="input" placeholder="give your password"><br>
+        <span id="forgetpass"><a href="">Forget password</a></span>
+
+        <input type="submit" id="sub" value="Form fill up"><br>
+        
+         <div class="footer">
+            <p id="txt3">or sign up using</p>
+            <span><img src="facebook02" alt="" class="suw"></span>
+            <span><img src="gmail.avif" alt="" class="suw"></span>
+            <span><img src="google.png" alt="" class="suw"></span>
+            
+        </div>
+        <span id="sup">SIGN UP</span>
+    </form>
+    <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+body{
+    background: linear-gradient(to bottom, #6ca4dd,  #b14be8);
+    background: linear-gradient(to right, #6ca4dd, #b14be8);
+    background: linear-gradient(135deg, #6ca4dd 10%,  #b14be8 90%);
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+form{
+    height: 650px;
+    width:400px;
+    border-radius:7px;
+    background-color: white;
+    position:absolute;
+    left:40%;
+    top:30px;
+
+}
+.txt{
+   padding-left:28px;
+}
+img{
+    height: 100px;
+    width:200px;
+    border:1px solid  black
+}
+
+.header {
+    text-align: center;
+    margin-top:30px;
+}
+.header img{
+    height:100px;
+    width:100px;
+}
+.input{
+    width:300px;
+    position:relative;
+    left:30px;
+}
+input:hover{
+    padding:5px;
+    background-color: lightseagreen;
+}
+#sub{
+    background-color: lightblue;
+    margin-top: 30px;
+    margin-left:40px;
+    padding:10px;
+    opacity:1;
+}
+.footer{
+    margin-left:80px;
+    margin-top:80px
+}
+.footer .suw{
+    height:30px;
+    width:30px;
+    margin:10px;
+    border-radius: 30px;
+    padding:10px;
+    margin-top:-2px;
+}
+.footer p{
+    margin-left:60px;
+    margin-top:40px;
+}
+#sub{
+    height:30px;
+    width:300px;
+    border-radius: 20px;
+    position:relative;
+    top:30px;
+}
+#forgetpass{
+    margin-left: 250px;
+}
+#sup{
+    position:relative;
+    top:40px;
+    left:160px
+}
